@@ -12,6 +12,7 @@ Private, on-device email writing assistance powered by Apple Foundation Models.
 - Make friendly
 - Make concise
 - Create reply
+- Always-on native spellchecking while typing, with local dictionary suggestions
 - Preview and edit results before replacing draft text
 - Uses selected text when available, otherwise the whole draft
 - Deterministic generation and safeguards against suspiciously expanded rewrites
@@ -22,6 +23,10 @@ The plugin uses the on-device Apple Foundation Model through macOS's built-in
 `fm` command. Email text is not sent to an external AI provider. The plugin
 never sends email automatically and never changes draft text before you click
 **Replace**.
+
+Native spelling checks also remain on-device. Misspellings are underlined and
+can be corrected from Mailspring's right-click menu; the plugin does not apply
+automatic replacements.
 
 ## Requirements
 
